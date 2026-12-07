@@ -74,4 +74,4 @@ I enjoy exploring security technologies, identifying vulnerabilities, solving pr
 
 [LinkedIn](YOUR_LINKEDIN_URL)
 
-[GitHub](https://github.com/YOUR_GITHUB_USERNAME) 
+[GitHub](https://github.com/YOUR_GITHUB_USERNAME)
